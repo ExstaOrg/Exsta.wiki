@@ -33,5 +33,6 @@ This document serves as a guide for interested parties to learn more about the d
 
 # Entity Relation Diagram
 
-![Entity relation diagram of Exsta](../images/Exsta-EntityRelationDiagram.png)
+[[/images/Exsta-EntityRelationDiagram.png]]
 
+Test
