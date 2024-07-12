@@ -1,6 +1,6 @@
 # Functional Design Document
 
-This is the functional design document for Exsta, a portfolio project intended to display and improve skills related to .NET Azure workloads.
+This is the functional design document for Exsta, a portfolio project intended to display and improve skills related to .NET Azure workloads. This document is an abbreviated functional design to give a quick overview of all the functional specifications. 
 
 # Table of Contents
 - [Functional Design Document](#functional-design-document)
