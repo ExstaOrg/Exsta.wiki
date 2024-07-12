@@ -10,7 +10,10 @@ This is the functional design document for Exsta, a portfolio project intended t
   - [Purpose](#purpose)
 - [System overview](#system-overview)
   - [System actors](#system-actors)
-- [Entity Relation Diagram](#entity-relation-diagram)
+- [Entity Relation Diagram (ERD)](#entity-relation-diagram-erd)
+  - [ERD Description](#erd-description)
+  - [ERD Enumerations](#erd-enumerations)
+- [Use Case Diagram (UCD)](#use-case-diagram-ucd)
 
 # Introduction
 
@@ -31,8 +34,24 @@ This document serves as a guide for interested parties to learn more about the d
 * **System**: Automated processes within the webshop.
 * **Warehouse staff**: Users who handle shipping and inventory (Note: Simplified).
 
-# Entity Relation Diagram
+# Entity Relation Diagram (ERD)
+
+## ERD Description
+
+The ERD depicts the data model of Exsta, including entities like Customer, Order, Product, Cart, and Shipment, and their relationships.
 
 [[/images/Exsta-EntityRelationDiagram.png]]
 
-Test
+The OrderProduct and CartProduct tables are used to track the relationships between those two tables without injecting lists of entities directly inside another entity as that can cause problems. This also allows for easy tracking of data relevant specifically to a product within a cart or order, such as the quantity of that product.
+
+## ERD Enumerations
+
+The enumerations found in the ERD above contain the following values:
+
+[[/images/Exsta-FunctionalEnums.png]]
+
+# Use Case Diagram (UCD)
+
+The Use Case Diagram illustrates the interactions between the system actors and the system.
+
+[[/images/Exsta-UseCaseDiagram.png]]
