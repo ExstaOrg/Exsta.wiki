@@ -21,9 +21,8 @@ This is the functional design document for Exsta, a portfolio project intended t
 - [Business Processes](#business-processes)
   - [Send Order Confirmation](#send-order-confirmation)
   - [Monitor Shipments](#monitor-shipments)
-  - [Manage Products](#manage-products)
+  - [Manage Products/Customers/Reviews](#manage-productscustomersreviews)
   - [Monitor Orders](#monitor-orders)
-  - [Manage Inventory (If applicable)](#manage-inventory-if-applicable)
 - [Non-Functional Requirements](#non-functional-requirements)
   - [Performance](#performance)
   - [Security](#security)
@@ -106,25 +105,19 @@ This process involves confirming an order by sending it for approval and notifyi
 
 This process involves sending shipment details to a third party, monitoring the status, and handling any issues that arise.
 
+[[/images/Business-Processes/Warehouse-Staff/MonitorShipments.png]]
 
+## Manage Products/Customers/Reviews
 
-## Manage Products
+Admin users can add, update, or remove products from the catalog. This flow is the same for both customers and reviews and so it has been reduced to one process for managing entities.
 
-Admin users can add, update, or remove products from the catalog.
-
-
+[[/images/Business-Processes/Admins/ManageEntities.png]]
 
 ## Monitor Orders
 
 Admin users can track order statuses and handle any issues.
 
-
-
-## Manage Inventory (If applicable)
-
-Admins manage inventory levels and update the system accordingly.
-
-
+[[/images/Business-Processes/Admin/MonitorOrders.png]]
 
 # Non-Functional Requirements
 
