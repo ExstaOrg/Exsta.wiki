@@ -111,7 +111,7 @@ This process involves sending shipment details to a third party, monitoring the 
 
 Admin users can add, update, or remove products from the catalog. This flow is the same for both customers and reviews and so it has been reduced to one process for managing entities.
 
-[[/images/Business-Processes/Admins/ManageEntities.png]]
+[[/images/Business-Processes/Admin/ManageEntities.png]]
 
 ## Monitor Orders
 
