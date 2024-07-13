@@ -1,6 +1,6 @@
 # Functional Design Document
 
-This is the functional design document for Exsta, a portfolio project intended to display and improve skills related to .NET Azure workloads. This document is an abbreviated functional design to give a quick overview of all the functional specifications. 
+This is the functional design document for Exsta, a portfolio project intended to display and improve skills related to .NET Azure workloads. This page is an abbreviated functional design to give a quick overview of all the functional specifications. 
 
 # Table of Contents
 - [Functional Design Document](#functional-design-document)
@@ -33,11 +33,11 @@ This is the functional design document for Exsta, a portfolio project intended t
 
 ## Scope
 
-This document outlines the functional specifications and requirements for the Exsta system. Exsta is a webshop-like solution which allows users to browse for and purchase products, much like a real webshop. It is intended to showcase skills within the .NET Azure workload and familiarity with systems and patterns commonly seen in this field, such as: Microservices, event based architecture, Azure function apps, servicebus integration and more.
+This page outlines the functional specifications and requirements for the Exsta system. Exsta is a webshop-like solution which allows users to browse for and purchase products, much like a real webshop. It is intended to showcase skills within the .NET Azure workload and familiarity with systems and patterns commonly seen in this field, such as: Microservices, event based architecture, Azure function apps, servicebus integration and more.
 
 ## Purpose
 
-This document serves as a guide for interested parties to learn more about the design behind Exsta and understand its different systems and functionalities.
+This page serves as a guide for interested parties to learn more about the design behind Exsta and understand its different systems and functionalities.
 
 # System overview
 
