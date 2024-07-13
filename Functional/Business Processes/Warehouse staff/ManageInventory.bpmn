@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_0305bxc" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.24.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.5.0">
+  <bpmn:process id="Process_03sylqf" isExecutable="true">
+    <bpmn:startEvent id="StartEvent_1" />
+    <bpmn:textAnnotation id="TextAnnotation_0kmdx3m">
+      <bpmn:text>Manage inventory</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_16cx5si" associationDirection="None" sourceRef="StartEvent_1" targetRef="TextAnnotation_0kmdx3m" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_03sylqf">
+      <bpmndi:BPMNShape id="_BPMNShape_StartEvent_2" bpmnElement="StartEvent_1">
+        <dc:Bounds x="179" y="159" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Association_16cx5si_di" bpmnElement="Association_16cx5si">
+        <di:waypoint x="197" y="159" />
+        <di:waypoint x="197" y="137" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="TextAnnotation_0kmdx3m_di" bpmnElement="TextAnnotation_0kmdx3m">
+        <dc:Bounds x="147" y="96" width="100.00000762939453" height="41" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

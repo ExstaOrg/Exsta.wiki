@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_01qkzxm" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.24.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.5.0">
+  <bpmn:process id="Process_1jdtnji" isExecutable="true">
+    <bpmn:startEvent id="StartEvent_1">
+      <bpmn:outgoing>Flow_1b79zc3</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_00i03hj" />
+    </bpmn:startEvent>
+    <bpmn:task id="Activity_03sgc8f" name="Determine shipment status">
+      <bpmn:incoming>Flow_1b79zc3</bpmn:incoming>
+      <bpmn:outgoing>Flow_1ywc6ei</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:sequenceFlow id="Flow_1b79zc3" sourceRef="StartEvent_1" targetRef="Activity_03sgc8f" />
+    <bpmn:endEvent id="Event_00mu1mf">
+      <bpmn:incoming>Flow_1ywc6ei</bpmn:incoming>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_1wt0o2i" />
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_1ywc6ei" sourceRef="Activity_03sgc8f" targetRef="Event_00mu1mf" />
+    <bpmn:textAnnotation id="TextAnnotation_1lpe6p0">
+      <bpmn:text>Send shipment notifications</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_09xo2se" associationDirection="None" sourceRef="StartEvent_1" targetRef="TextAnnotation_1lpe6p0" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1jdtnji">
+      <bpmndi:BPMNShape id="Event_1y8ebi0_di" bpmnElement="StartEvent_1">
+        <dc:Bounds x="179" y="159" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_03sgc8f_di" bpmnElement="Activity_03sgc8f">
+        <dc:Bounds x="270" y="137" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_00mu1mf_di" bpmnElement="Event_00mu1mf">
+        <dc:Bounds x="432" y="159" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Association_09xo2se_di" bpmnElement="Association_09xo2se">
+        <di:waypoint x="197" y="159" />
+        <di:waypoint x="197" y="131" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="TextAnnotation_1lpe6p0_di" bpmnElement="TextAnnotation_1lpe6p0">
+        <dc:Bounds x="147" y="90" width="100.00000762939453" height="41" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1b79zc3_di" bpmnElement="Flow_1b79zc3">
+        <di:waypoint x="215" y="177" />
+        <di:waypoint x="270" y="177" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1ywc6ei_di" bpmnElement="Flow_1ywc6ei">
+        <di:waypoint x="370" y="177" />
+        <di:waypoint x="432" y="177" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
