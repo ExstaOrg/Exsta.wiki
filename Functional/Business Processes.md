@@ -31,4 +31,14 @@ When a user wants to access their account, they must log in by providing their e
 
 ### Steps
 
-1. The user
+1. The user enters the required information into the form.
+2. The information must be validated, is it a valid email address?
+3. Check if the entered email address is registered as a user. If not, display an error informing the user that either the password or email address was incorrect.
+4. Check if the entered password matches the (peppered + salted) password in the database. If not, display the **same error message** as in the previous step.
+5. Generate and store the user session token.
+
+## Browse/Search products
+
+When a user
+
+[[/images/Functional/Business-Processes/User/BrowseProducts.png]]
