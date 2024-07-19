@@ -54,7 +54,7 @@ This page serves as a guide for interested parties to learn more about the desig
 
 The ERD depicts the data model of Exsta, including entities like Customer, Order, Product, Cart, and Shipment, and their relationships.
 
-[[/images/Exsta-EntityRelationDiagram.png]]
+[[/images/Functional/Exsta-EntityRelationDiagram.png]]
 
 The OrderProduct and CartProduct tables are used to track the relationships between those two tables without injecting lists of entities directly inside another entity as that can cause problems. This also allows for easy tracking of data relevant specifically to a product within a cart or order, such as the quantity of that product.
 
@@ -62,13 +62,13 @@ The OrderProduct and CartProduct tables are used to track the relationships betw
 
 The enumerations found in the ERD above contain the following values:
 
-[[/images/Exsta-FunctionalEnums.png]]
+[[/images/Functional/Exsta-FunctionalEnums.png]]
 
 # Use Case Diagram (UCD)
 
 The Use Case Diagram illustrates the interactions between the system actors and the system.
 
-[[/images/Exsta-UseCaseDiagram.png]]
+[[/images/Functional/Exsta-UseCaseDiagram.png]]
 
 ## Key Use Cases
 
@@ -99,25 +99,25 @@ The Use Case Diagram illustrates the interactions between the system actors and 
 
 This process involves confirming an order by sending it for approval and notifying the customer of the order status.
 
-[[/images/Business-Processes/System/SendOrderConfirmation.png]]
+[[/images/Functional/Business-Processes/System/SendOrderConfirmation.png]]
 
 ## Monitor Shipments
 
 This process involves sending shipment details to a third party, monitoring the status, and handling any issues that arise.
 
-[[/images/Business-Processes/Warehouse-Staff/MonitorShipments.png]]
+[[/images/Functional/Business-Processes/Warehouse-Staff/MonitorShipments.png]]
 
 ## Manage Products/Customers/Reviews
 
 Admin users can add, update, or remove products from the catalog. This flow is the same for both customers and reviews and so it has been reduced to one process for managing entities.
 
-[[/images/Business-Processes/Admin/ManageEntities.png]]
+[[/images/Functional/Business-Processes/Admin/ManageEntities.png]]
 
 ## Monitor Orders
 
 Admin users can track order statuses and handle any issues.
 
-[[/images/Business-Processes/Admin/MonitorOrders.png]]
+[[/images/Functional/Business-Processes/Admin/MonitorOrders.png]]
 
 # Non-Functional Requirements
 
