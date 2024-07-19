@@ -6,7 +6,7 @@ This page will contain all of the business processes and an elaboration on its s
 
 ## Register User
 
-When a user wants to purchase items from the webstore, they first need to register an account. This flow will faciliatate this process, allowing users to register using an email address and a password.
+When a user wants to purchase items from the webshop, they first need to register an account. This flow will faciliatate this process, allowing users to register using an email address and a password.
 
 [[/images/Functional/Business-Processes/User/RegisterUser.png]]
 
@@ -22,3 +22,13 @@ When a user wants to purchase items from the webstore, they first need to regist
 3. Once all information has been verified, the password should be salted and hashed. Use [this](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) link as a guideline for the necessary protection.
 
 Because the user has proven their access to the email account in step 1, no further confirmation is needed. 
+
+## Login User
+
+When a user wants to access their account, they must log in by providing their email address and password.
+
+[[/images/Functional/Business-Processes/User/LoginUser.png]]
+
+### Steps
+
+1. The user
