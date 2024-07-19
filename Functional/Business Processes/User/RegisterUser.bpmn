@@ -28,9 +28,6 @@
       <bpmn:outgoing>Flow_0blmf7l</bpmn:outgoing>
     </bpmn:task>
     <bpmn:sequenceFlow id="Flow_0fyedww" name="No" sourceRef="Gateway_00uw5ft" targetRef="Activity_0mwrd1t" />
-    <bpmn:endEvent id="Event_0xs2hv6">
-      <bpmn:incoming>Flow_1sey7nr</bpmn:incoming>
-    </bpmn:endEvent>
     <bpmn:intermediateCatchEvent id="Event_0tl8chr" name="Registration">
       <bpmn:outgoing>Flow_0bzvnpt</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_0kkjoru" />
@@ -72,6 +69,10 @@
       <bpmn:incoming>Flow_1gs7h0z</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:sequenceFlow id="Flow_1gs7h0z" sourceRef="Activity_1b6a94g" targetRef="Event_1jfqjke" />
+    <bpmn:endEvent id="Event_0xs2hv6" name="Account tried">
+      <bpmn:incoming>Flow_1sey7nr</bpmn:incoming>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_1y6i43i" />
+    </bpmn:endEvent>
     <bpmn:textAnnotation id="TextAnnotation_0b1zvqx">
       <bpmn:text>Register user</bpmn:text>
     </bpmn:textAnnotation>
@@ -103,9 +104,6 @@
       <bpmndi:BPMNShape id="Activity_0mwrd1t_di" bpmnElement="Activity_0mwrd1t">
         <dc:Bounds x="550" y="420" width="100" height="80" />
         <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_0xs2hv6_di" bpmnElement="Event_0xs2hv6">
-        <dc:Bounds x="692" y="209" width="36" height="36" />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Event_0tl8chr_di" bpmnElement="Event_0tl8chr">
         <dc:Bounds x="162" y="329" width="36" height="36" />
@@ -142,6 +140,12 @@
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Event_1pmhq2u_di" bpmnElement="Event_1pmhq2u">
         <dc:Bounds x="722" y="442" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1drm7pl_di" bpmnElement="Event_0xs2hv6">
+        <dc:Bounds x="692" y="209" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="678" y="252" width="64" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Association_004k0kq_di" bpmnElement="Association_004k0kq">
         <di:waypoint x="177" y="96" />
