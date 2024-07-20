@@ -39,6 +39,31 @@ When a user wants to access their account, they must log in by providing their e
 
 ## Browse/Search products
 
-When a user
+When a user wants to search for products, they can do so via the search bar.
 
 [[/images/Functional/Business-Processes/User/BrowseProducts.png]]
+
+## Manage products in cart
+
+When a user
+
+[[/images/Functional/Business-Processes/User/ManageProductsInCart.png]]
+
+## Purchase products in cart
+
+[[/images/Functional/Business-Processes/User/PurchaseProductsInCart.png]]
+
+## Edit customer details
+
+[[/images/Functional/Business-Processes/User/EditCustomerDetails.png]]
+
+## Review product
+
+[[/images/Functional/Business-Processes/User/ReviewProduct.png]]
+
+## Track order status
+
+[[/images/Functional/Business-Processes/User/TrackOrderStatus.png]]
+
+# System
+
