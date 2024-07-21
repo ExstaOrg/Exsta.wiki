@@ -83,15 +83,43 @@ When a user wants to purchase the items in their cart, they can do so via the ca
 
 ## Edit customer details
 
+When a user wants to edit their account details, they can do so on their account page.
+
 [[/images/Functional/Business-Processes/User/EditCustomerDetails.png]]
+
+### Steps
+
+1. The user accesses their account details page.
+2. They edit details they wish to change.
+3. They click on a 'Save' button, and the input is validated:
+   1. If valid, save changes and send an email letting the user know they changed their account details.
+   2. If not valid, prompt the user with an error informing them which field(s) had/have which issue(s).
 
 ## Review product
 
+When a user wants to leave a review, they can do so on the product page.
+
 [[/images/Functional/Business-Processes/User/ReviewProduct.png]]
+
+### Steps
+
+1. The user accesses the product they wish to leave a review on (they can only review products that their account has ordered).
+2. They select the number of stars they wish to rate the product (1 up to 5), then they write a text of up to 250 characters to add to the review. After this they publish the review.
+3. An admin can then read the review and either approve or deny it, depending on whether it follows guidelines:
+   1. If approved, the review is made public.
+   2. If denied, the user can edit the review to make it meet guidelines.
 
 ## Track order status
 
+When users want to see the status of their order, they can see that by accessing the order in their order history.
+
 [[/images/Functional/Business-Processes/User/TrackOrderStatus.png]]
+
+### Steps
+
+1. The user accesses the order they wish to check.
+2. The system retrieves the current order status from the database, this should be updated live as the shipment service processes the shipment.
+3. Whenever an updte to the order is confirmed, send a notification to the user.
 
 # System
 
