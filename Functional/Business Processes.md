@@ -43,15 +43,43 @@ When a user wants to search for products, they can do so via the search bar.
 
 [[/images/Functional/Business-Processes/User/BrowseProducts.png]]
 
+### Steps
+
+1. The user opens the home page and selects the search bar to input search criteria.
+2. Once the user submits the query, search for products that fit that query:
+   1. If there are products found, display them.
+   2. If there are no products found, display an error informing the user of that.
+3. User can then interact with the individual items, clicking on them to browse to the product page.
+
 ## Manage products in cart
 
-When a user
+When a user wants to change the amount of items in their cart, they can do so via the cart page/pop-up.
 
 [[/images/Functional/Business-Processes/User/ManageProductsInCart.png]]
 
+### Steps
+
+1. The user clicks on the cart icon to open it.
+2. The user can adjust the number of items or remove an item entirely.
+3. The user can apply a discount code to the cart if they wish.
+4. Once an item has been adjusted or a discount has been applied, the system must recalculate the total price.
+
 ## Purchase products in cart
 
+When a user wants to purchase the items in their cart, they can do so via the cart page/pop-up.
+
 [[/images/Functional/Business-Processes/User/PurchaseProductsInCart.png]]
+
+### Steps
+
+1. The user clicks on the 'Purchase'/'Checkout'/'Buy' button at the bottom of the cart.
+2. They enter shipping/billing information, if necessary. Otherwise verify that the stored information is correct.
+3. Allow the user to review their order by providing an overview of which items are being purchased and to which address it is being shipped and/or billed.
+4. Once the user is ready to proceed, they confirm they want to purchase the items by clicking on a button.
+5. Send the payment request to the third party payment service. There are two options for what happens after this:
+   1. The payment is succesful: Send an order confirmation to the user, update inventory and generate a shipping request on the shipper service.
+   2. The payment is denied: Send the user back to the order payment page and allow them to try again.
+6. If a payment is not successful on an order within 24 hours, it is cancelled.
 
 ## Edit customer details
 
