@@ -23,7 +23,7 @@ When a user wants to purchase items from the webshop, they first need to registe
 
 Because the user has proven their access to the email account in step 1, no further confirmation is needed. 
 
-### Screen design
+### Screen designs
 
 To got to this page user first need to head to the login page displayed a little below.
 
@@ -43,7 +43,7 @@ When a user wants to access their account, they must log in by providing their e
 4. Check if the entered password matches the (peppered + salted) password in the database. If not, display the **same error message** as in the previous step.
 5. Generate and store the user session token.
 
-### Screen design
+### Screen designs
 
 This is also the screen where the customer heads to when they want to create a new account.
 
@@ -101,6 +101,10 @@ When a user wants to change the amount of items in their cart, they can do so vi
 3. The user can apply a discount code to the cart if they wish.
 4. Once an item has been adjusted or a discount has been applied, the system must recalculate the total price.
 
+### Screen Designs
+
+[[/images/Functional/Use-Case-Screen-Designs/User/ViewCart.png]]
+
 ## Purchase products in cart
 
 When a user wants to purchase the items in their cart, they can do so via the cart page/pop-up.
@@ -109,7 +113,7 @@ When a user wants to purchase the items in their cart, they can do so via the ca
 
 ### Steps
 
-1. The user clicks on the 'Purchase'/'Checkout'/'Buy' button at the bottom of the cart.
+1. The user clicks on the 'Place Order' button at the bottom of the cart.
 2. They enter shipping/billing information, if necessary. Otherwise verify that the stored information is correct.
 3. Allow the user to review their order by providing an overview of which items are being purchased and to which address it is being shipped and/or billed.
 4. Once the user is ready to proceed, they confirm they want to purchase the items by clicking on a button.
@@ -117,6 +121,16 @@ When a user wants to purchase the items in their cart, they can do so via the ca
    1. The payment is succesful: Send an order confirmation to the user, update inventory and generate a shipping request on the shipper service.
    2. The payment is denied: Send the user back to the order payment page and allow them to try again.
 6. If a payment is not successful on an order within 24 hours, it is cancelled.
+
+### Screen Designs
+
+#1
+
+[[/images/Functional/Use-Case-Screen-Designs/User/PurchaseProductP1.png]]
+
+#2
+
+[[/images/Functional/Use-Case-Screen-Designs/User/PurchaseProductP2.png]]
 
 ## Edit customer details
 
@@ -132,6 +146,20 @@ When a user wants to edit their account details, they can do so on their account
    1. If valid, save changes and send an email letting the user know they changed their account details.
    2. If not valid, prompt the user with an error informing them which field(s) had/have which issue(s).
 
+### Screen Designs
+
+#1
+
+[[/images/Functional/Use-Case-Screen-Designs/User/AccountPageP1.png]]
+
+#2
+
+[[/images/Functional/Use-Case-Screen-Designs/User/AccountPageP2.png]]
+
+#3
+
+[[/images/Functional/Use-Case-Screen-Designs/User/AccountPageP3.png]]
+
 ## Review product
 
 When a user wants to leave a review, they can do so on the product page.
@@ -146,6 +174,10 @@ When a user wants to leave a review, they can do so on the product page.
    1. If approved, the review is made public.
    2. If denied, the user can edit the review to make it meet guidelines.
 
+### Screen Designs
+
+[[/images/Functional/Use-Case-Screen-Designs/User/ReviewOrder.png]]
+
 ## Track order status
 
 When users want to see the status of their order, they can see that by accessing the order in their order history.
@@ -157,6 +189,16 @@ When users want to see the status of their order, they can see that by accessing
 1. The user accesses the order they wish to check.
 2. The system retrieves the current order status from the database, this should be updated live as the shipment service processes the shipment.
 3. Whenever an updte to the order is confirmed, send a notification to the user.
+
+### Screen Designs
+
+In order for the customer to see the order status of an order they must be able to see an overview of all the orders they placed as well, be it fufilled or not.
+
+#1
+[[/images/Functional/Use-Case-Screen-Designs/User/ViewOrders.png]]
+#2
+
+[[/images/Functional/Use-Case-Screen-Designs/User/PurchaseProductP3_OrderStatus.png]]
 
 # System
 
