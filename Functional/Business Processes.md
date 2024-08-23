@@ -23,6 +23,9 @@ When a user wants to purchase items from the webshop, they first need to registe
 
 Because the user has proven their access to the email account in step 1, no further confirmation is needed. 
 
+### Screen designs
+[[/images/Functional/Use-Case-Screen-Designs/User/Register.png]]
+
 ## Login User
 
 When a user wants to access their account, they must log in by providing their email address and password.
