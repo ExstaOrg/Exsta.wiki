@@ -23,7 +23,10 @@ When a user wants to purchase items from the webshop, they first need to registe
 
 Because the user has proven their access to the email account in step 1, no further confirmation is needed. 
 
-### Screen designs
+### Screen design
+
+To got to this page user first need to head to the login page displayed a little below.
+
 [[/images/Functional/Use-Case-Screen-Designs/User/Register.png]]
 
 ## Login User
@@ -40,6 +43,12 @@ When a user wants to access their account, they must log in by providing their e
 4. Check if the entered password matches the (peppered + salted) password in the database. If not, display the **same error message** as in the previous step.
 5. Generate and store the user session token.
 
+### Screen design
+
+This is also the screen where the customer heads to when they want to create a new account.
+
+[[/images/Functional/Use-Case-Screen-Designs/User/Login.png]]
+
 ## Browse/Search products
 
 When a user wants to search for products, they can do so via the search bar.
@@ -53,6 +62,31 @@ When a user wants to search for products, they can do so via the search bar.
    1. If there are products found, display them.
    2. If there are no products found, display an error informing the user of that.
 3. User can then interact with the individual items, clicking on them to browse to the product page.
+
+### Screen Designs
+
+Searching products contains multiple parts.
+
+1. Go to the browse page where featured items are displayed as well as different catagories to search for something more specific.
+2. The customer can use the search function to find specific product and get a small preview of found results.
+3. Customer can get a more detailed overview of all found results.
+4. Customer is able to go to detail page of a specific product by clicking on it.
+
+#1
+
+[[/images/Functional/Use-Case-Screen-Designs/User/BrowseProducts.png]]
+
+#2
+
+[[/images/Functional/Use-Case-Screen-Designs/User/SearchProductsP1.png]]
+
+#3
+
+[[/images/Functional/Use-Case-Screen-Designs/User/SearchProductsP2.png]]
+
+#4
+
+[[/images/Functional/Use-Case-Screen-Designs/User/ProductDetail.png]]
 
 ## Manage products in cart
 
