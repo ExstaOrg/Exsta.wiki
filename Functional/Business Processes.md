@@ -25,7 +25,9 @@ Because the user has proven their access to the email account in step 1, no furt
 
 ### Screen designs
 
-To got to this page user first need to head to the login page displayed a little below.
+To got to this page user first arrives at the home screen and then needs to head to the login page displayed a little below.
+
+[[/images/Functional/Use-Case-Screen-Designs/User/Home.png]]
 
 [[/images/Functional/Use-Case-Screen-Designs/User/Register.png]]
 
@@ -131,7 +133,7 @@ When a user wants to purchase the items in their cart, they can do so via the ca
 #2
 
 [[/images/Functional/Use-Case-Screen-Designs/User/PurchaseProductP2.png]]
-
+d  
 ## Edit customer details
 
 When a user wants to edit their account details, they can do so on their account page.
