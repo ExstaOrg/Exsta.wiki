@@ -1,12 +1,12 @@
 # Business Processes
 
-This page will contain all of the business processes and an elaboration on its steps. It is intended for developers to use as a reference point while they implement functionality. even een testje
+This page will contain all of the business processes and an elaboration on its steps. It is intended for developers to use as a reference point while they implement functionality.
 
 # User/Customer
 
 ## Register User
 
-When a user wants to purchase items from the webshop, they first need to register an account. This flow will faciliatate this process, allowing users to register using an email address and a password.
+When a user wants to purchase items from the webshop, they first need to register an account. This flow will facilatate this process, allowing users to register using an email address and a password.
 
 [[/images/Functional/Business-Processes/User/RegisterUser.png]]
 
@@ -14,7 +14,7 @@ When a user wants to purchase items from the webshop, they first need to registe
 
 1. The user is first prompted with a simple email form, upon entering the email the next action depends on whether that email is registered to an existing user or not:
    1. If the user exists, send an email informing the user that someone tried registering with their email account. They can either reset their password or ignore the email if it wasn't them.
-   2. If the user did not exist, send an email with a link to a registration form.
+   2. If the user did not exist, send an email with a link to a registration form. This form expires after 24 hours.
 2. Once the user enters the requested information in the registration form, it must be validated:
    1.  Password must be longer than 7 characters, and is not allowed to consist of characters of one type (not all lower- or uppercase letters, not all numbers, etc.).
    2.  Should include a password strength indicator.
